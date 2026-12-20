@@ -17,7 +17,7 @@ Previously, I was the IDEA Section 618 data steward at the U.S. Department of Ed
 Much of my federal work has to stay private due to government privacy requirements. Here are a few fun projects I can share.
 
 **[Predicting Legendary Pokémon](https://juliettegudknecht-code.github.io/PokemonProject/)** · Python and machine learning  
-I revisited my [2022 class project](https://github.com/juliettegudknecht-code/PokemonProject/blob/main/JulietteGudknecht_final_project.ipynb) in 2026 to see how well five models could identify Legendary Pokémon from a generation they’d never seen. I tested the models on later generations and used 2,000 paired bootstrap samples to compare all six stats with the total alone.  
+I picked up my [2022 class project](https://github.com/juliettegudknecht-code/PokemonProject/blob/main/JulietteGudknecht_final_project.ipynb) again in 2026 as a side project for fun. I wanted to see how well five models could identify Legendary Pokémon from a generation they’d never seen. I tested the models on later generations and used 2,000 paired bootstrap samples to compare all six stats with the total alone.  
 [Explore the live site](https://juliettegudknecht-code.github.io/PokemonProject/) · [View the updated analysis](https://github.com/juliettegudknecht-code/PokemonProject/blob/main/extensions.py)
 
 **[TTB by the Numbers](https://github.com/juliettegudknecht-code/ttb)** · Data visualization  
