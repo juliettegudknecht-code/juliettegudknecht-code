@@ -35,5 +35,3 @@ M.S. in Applied Statistics, Columbia University
 B.S. in Physics and Data Science, Bloomsburg University
 
 </details>
-
-[![An illustrated exoplanet transit light curve, a nod to my time working with Kepler data.](./transit.svg)](https://juliettegudknecht-code.github.io/portfolio/)
