@@ -14,6 +14,8 @@ I got my start in physics, working with data from NASA’s Kepler and Hubble mis
 
 ## A few things I’ve worked on
 
+A lot of my work projects have to stay private because of government privacy requirements. Here are a few fun ones I can share!
+
 **[TTB by the Numbers](https://github.com/juliettegudknecht-code/ttb)** · Data visualization  
 I turned a century of federal tax rates and a decade of collections into a 1920s picture show. There’s even a speakeasy password at the door.
 
