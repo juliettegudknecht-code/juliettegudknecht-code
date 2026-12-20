@@ -1,32 +1,37 @@
-<h1 align="center">Juliette Gudknecht</h1>
-<p align="center"><strong>Federal Data Scientist &nbsp; · &nbsp; Applied Statistician</strong></p>
+[![Juliette Gudknecht, Federal Data Scientist and Applied Statistician. Data that counts everyone.](./profile.svg)](https://juliettegudknecht-code.github.io/portfolio/)
+
 <p align="center">
-  <a href="https://juliettegudknecht-code.github.io/portfolio/">Portfolio</a> &nbsp; ✦ &nbsp;
+  <a href="https://juliettegudknecht-code.github.io/portfolio/">See my portfolio</a> &nbsp; ✦ &nbsp;
   <a href="https://scholar.google.com/citations?user=ddCdV7wAAAAJ&amp;hl=en">Google Scholar</a> &nbsp; ✦ &nbsp;
   <a href="https://www.linkedin.com/in/juliettegudknecht/">LinkedIn</a>
 </p>
 
-![Illustrated transit light curve showing a dip in starlight as a planet crosses a star](./transit.svg)
+## Hi, I’m Juliette.
 
-Hi, I’m Juliette. I started out studying physics and data science, worked with data from NASA’s Kepler and Hubble missions, and now build statistical tools for federal programs.
+I write Python to automate federal grant calculations and design accessible dashboards for the people who use those numbers. Before that, I was the IDEA Section 618 data steward at the U.S. Department of Education.
 
-My favorite question is **“What changed, and why?”** Sometimes the answer is buried in a definition that changed between years. I write Python to catch those differences and design dashboards so the people using the numbers can investigate them, too.
+I got my start in physics, working with data from NASA’s Kepler and Hubble missions. I still love the moment when a little dip in a graph makes you stop and ask what happened.
 
-## Selected projects
+## A few things I’ve worked on
 
-### [TTB by the Numbers](https://github.com/juliettegudknecht-code/ttb)
-What would a century of federal tax data look like in a 1920s speakeasy? I built a Prohibition-era picture show with illustrated charts, historical tax rates and a decade of collections. The front door has a password, so the link goes straight to the source code.
+**[TTB by the Numbers](https://github.com/juliettegudknecht-code/ttb)** · Data visualization  
+I turned a century of federal tax rates and a decade of collections into a 1920s picture show. There’s even a speakeasy password at the door.
 
-### [Modeling heart failure outcomes](https://github.com/juliettegudknecht-code/HeartFailureStatsProject)
-With just 299 patient records, how much confidence can we place in a model comparison? Our team compared logistic regression, discriminant analysis and decision trees, then examined how sample size and follow-up limited our conclusions.
+**[Modeling heart failure outcomes](https://github.com/juliettegudknecht-code/HeartFailureStatsProject)** · Applied statistics  
+Our team compared logistic regression, discriminant analysis and decision trees. With just 299 patient records, we also had to ask how much confidence to place in the results.
 
-### [Le Petit Observatoire](https://github.com/juliettegudknecht-code/le-petit-observatoire)
-I wanted to practice French, so I built a tiny solar system. Each planet holds a set of flashcards, there are verb drills and French audio, and my pug Cosmo came along for the ride.
+**[Le Petit Observatoire](https://github.com/juliettegudknecht-code/le-petit-observatoire)** · Just for fun  
+I wanted to practice French, so I built a tiny solar system. Each planet has its own flashcards. My pug Cosmo came along for the ride.
 
-## At my desk
+<details>
+<summary><strong>Tools and education</strong></summary>
 
 **Analysis** &nbsp; Python · R · SQL · Excel  
 **Visualization and apps** &nbsp; Power BI · Power Apps · JavaScript · HTML · CSS
 
 M.S. in Applied Statistics, Columbia University  
 B.S. in Physics and Data Science, Bloomsburg University
+
+</details>
+
+[![An illustrated exoplanet transit light curve, a nod to my time working with Kepler data.](./transit.svg)](https://juliettegudknecht-code.github.io/portfolio/)
