@@ -6,27 +6,27 @@
   <a href="https://www.linkedin.com/in/juliettegudknecht/">LinkedIn</a>
 </p>
 
-## Hi, I’m Juliette.
+## About Me
 
 I’m a federal data scientist. I use Python to automate grant calculations and build accessible dashboards. When a funding estimate changes, I want to know how much of that change comes from the underlying data and how much comes from the way we calculated it.
 
 Previously, I was the IDEA Section 618 data steward at the U.S. Department of Education. I started out in physics and data science, working with data from NASA’s Kepler and Hubble missions.
 
-## A few things I’ve worked on
+## Selected Projects
 
-Much of my federal work has to stay private due to government privacy requirements. Here are a few projects I’ve had fun working on that I can share.
+Much of my federal work has to stay private due to government privacy requirements. Here are a few fun projects I can share.
 
 **[TTB by the Numbers](https://github.com/juliettegudknecht-code/ttb)** · Data visualization  
 I turned a century of federal tax rates and a decade of collections into a 1920s picture show. There’s even a speakeasy password at the door.
 
-**[Modeling heart failure outcomes](https://github.com/juliettegudknecht-code/HeartFailureStatsProject)** · Applied statistics  
+**[Modeling Heart Failure Outcomes](https://github.com/juliettegudknecht-code/HeartFailureStatsProject)** · Applied statistics  
 Our team compared logistic regression, discriminant analysis and decision trees. With 299 patient records, we had to be careful about how much we could conclude from differences in model accuracy.
 
-**[Le Petit Observatoire](https://github.com/juliettegudknecht-code/le-petit-observatoire)** · Just for fun  
+**[Le Petit Observatoire](https://github.com/juliettegudknecht-code/le-petit-observatoire)** · Web development  
 I wanted to practice French, so I built a tiny solar system. Each planet has its own flashcards. My pug Cosmo came along for the ride.
 
 <details>
-<summary><strong>Tools and education</strong></summary>
+<summary><strong>Technical Skills and Education</strong></summary>
 
 **Analysis** &nbsp; Python · R · SQL · Excel  
 **Visualization and apps** &nbsp; Power BI · Power Apps · JavaScript · HTML · CSS
