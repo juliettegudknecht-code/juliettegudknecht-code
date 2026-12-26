@@ -36,6 +36,6 @@ I wanted to practice French, so I built a tiny solar system. Each planet has its
 **Visualization and apps** &nbsp; Power BI · Power Apps · JavaScript · HTML · CSS
 
 M.S. in Applied Statistics, Columbia University  
-B.S. in Physics and Data Science, Bloomsburg University
+B.A. in Physics and Data Science, Bloomsburg University
 
 </details>
