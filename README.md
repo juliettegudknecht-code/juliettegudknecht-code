@@ -17,8 +17,8 @@ Previously, I was the IDEA Section 618 data steward at the U.S. Department of Ed
 Much of my federal work has to stay private due to government privacy requirements. Here are a few fun projects I can share.
 
 **[Predicting Legendary Pokémon](https://juliettegudknecht-code.github.io/PokemonProject/)** · Python and machine learning  
-I picked up my [2022 class project](https://github.com/juliettegudknecht-code/PokemonProject/blob/main/JulietteGudknecht_final_project.ipynb) again in 2026 as a side project for fun. I wanted to see how well five models could identify Legendary Pokémon from a generation they’d never seen. I tested the models on later generations and used 2,000 paired bootstrap samples to compare all six stats with the total alone.  
-[Explore the live site](https://juliettegudknecht-code.github.io/PokemonProject/) · [View the updated analysis](https://github.com/juliettegudknecht-code/PokemonProject/blob/main/extensions.py)
+I picked up my [2022 class project](https://github.com/juliettegudknecht-code/PokemonProject/blob/main/JulietteGudknecht_final_project.ipynb) again in 2026 as a side project for fun. I wanted to see how well seven models could identify Legendary Pokémon from a generation they’d never seen. Nearest neighbors and logistic regression came out nearly tied. Logistic regression got 19 of its 21 picks right.  
+[Explore the live site](https://juliettegudknecht-code.github.io/PokemonProject/) · [View the updated analysis](https://github.com/juliettegudknecht-code/PokemonProject/tree/main/analysis)
 
 **[TTB by the Numbers](https://github.com/juliettegudknecht-code/ttb)** · Data visualization  
 I turned a century of federal tax rates and a decade of collections into a 1920s picture show. There’s even a speakeasy password at the door.
